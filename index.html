@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+    <meta charset="UTF-8">
+    <title>Ramazan</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="stars"></canvas>
+
+<div class="top-bar">
+    <button onclick="toggleLanguage()">SQ / EN</button>
+    <button onclick="toggleDarkMode()">🌙</button>
+</div>
+
+<!-- LOGO -->
+<div class="logo">
+    <svg width="60" height="60" viewBox="0 0 100 100">
+        <path d="M60 10
+                 A40 40 0 1 0 60 90
+                 A30 30 0 1 1 60 10"
+              fill="#d4af37"/>
+        <circle cx="70" cy="30" r="4" fill="#d4af37"/>
+    </svg>
+</div>
+
+<header class="fade-in">
+    <h1 id="title">Ramazan</h1>
+    <p id="subtitle">Një muaj për të pastruar zemrën</p>
+</header>
+
+<section class="quote fade-in">
+    <p id="dailyText"></p>
+</section>
+
+<section class="values fade-in">
+    <div id="v1">Durimi</div>
+    <div id="v2">Falja</div>
+    <div id="v3">Heshtja</div>
+</section>
+
+<section class="calendar fade-in">
+    <h2 id="calendarTitle">Ramazani – 30 ditë</h2>
+    <div class="days" id="calendar"></div>
+</section>
+
+<audio id="duaAudio" loop>
+    <source src="dua.mp3" type="audio/mpeg">
+</audio>
+<button class="audio-btn" onclick="toggleAudio()">🔊</button>
+
+<footer>
+    <p>Projekt edukativ dhe shpirtëror për Ramazanin</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
